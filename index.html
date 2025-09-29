@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Đào Vàng - Gold Miner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Game Header -->
+        <div class="game-header">
+            <div class="score-info">
+                <div class="score-item">
+                    <span>Tiền:</span>
+                    <span id="money">$0</span>
+                </div>
+                <div class="score-item">
+                    <span>Mục tiêu:</span>
+                    <span id="target">$650</span>
+                </div>
+                <div class="score-item">
+                    <span>Thời gian:</span>
+                    <span id="time">60s</span>
+                </div>
+            </div>
+            <div class="miner-avatar">
+                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMjgiIGZpbGw9IiNGRkRCOEIiIHN0cm9rZT0iIzNCMzgyRiIgc3Ryb2tlLXdpZHRoPSI0Ii8+CjxjaXJjbGUgY3g9IjIyIiBjeT0iMjQiIHI9IjMiIGZpbGw9IiMzQjM4MkYiLz4KPGNpcmNsZSBjeD0iMzgiIGN5PSIyNCIgcj0iMyIgZmlsbD0iIzNCMzgyRiIvPgo8cGF0aCBkPSJNMjIgMzZRMzAgNDAgMzggMzYiIHN0cm9rZT0iIzNCMzgyRiIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIi8+CjxwYXRoIGQ9Ik0yMCA4UTMwIDQgNDAgOCIgZmlsbD0iI0JEOTc1MyIvPgo8L3N2Zz4K" alt="Miner">
+            </div>
+        </div>
+
+        <!-- Game Canvas -->
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <!-- Game Controls -->
+        <div class="game-controls">
+            <button id="startBtn" class="control-btn">Bắt Đầu</button>
+            <button id="pauseBtn" class="control-btn">Tạm Dừng</button>
+            <button id="resetBtn" class="control-btn">Chơi Lại</button>
+        </div>
+
+        <!-- Game Over Modal -->
+        <div id="gameOverModal" class="modal hidden">
+            <div class="modal-content">
+                <h2 id="gameOverTitle">Kết Thúc Game!</h2>
+                <p id="gameOverMessage">Bạn đã thu thập được $<span id="finalScore">0</span></p>
+                <div id="gameOverResult" class="result"></div>
+                <button id="playAgainBtn" class="control-btn">Chơi Lại</button>
+            </div>
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            <h3>Hướng dẫn chơi:</h3>
+            <p>• Nhấn chuột hoặc phím Space để thả móc câu</p>
+            <p>• Thu thập vàng và kim cương để kiếm tiền</p>
+            <p>• Tránh các tảng đá nặng</p>
+            <p>• Đạt mục tiêu trước khi hết thời gian!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
